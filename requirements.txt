@@ -1,0 +1,10 @@
+accelerate
+bitsandbytes
+huggingface_hub
+openai
+openpyxl
+pandas
+peft
+torch
+transformers
+vllm

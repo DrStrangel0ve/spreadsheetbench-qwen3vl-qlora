@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.env
+*.pyc
+*.log
+*.xlsx
+*.xls
+*.csv
+*.jsonl
+outputs/
+data/
